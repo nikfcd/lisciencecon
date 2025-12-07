@@ -1,10 +1,13 @@
+import 'energymomentum.dart';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'nexus_core/chromatic_palette.dart';
 import 'nexus_core/orbital_navigator.dart';
 
-void main() {
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  await GravityForce.activatePortal();
   SystemChrome.setPreferredOrientations([
     DeviceOrientation.portraitUp,
     DeviceOrientation.portraitDown,
